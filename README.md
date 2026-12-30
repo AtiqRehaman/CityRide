@@ -33,6 +33,13 @@ CityRide/
 │   ├── processed/                  # Cleaned & enriched Parquet + quarantined rows
 │   └── curated/                    # Pre-aggregated Parquet tables & small CSV/JSON samples
 │       └── samples/                # 1,000-row CSV/Parquet & JSON comparison outputs
+│       └── borough_metrics.parquet/
+│       └── hourly_demand.parquet/
+│       └── payment_summary.parquet/
+│       └── popular_routes.parquet/
+│       └── ranked_zones_by_borough.parquet/
+│       └── top_hours.parquet/
+│       └── trips_by_zone.parquet/
 ├── src/
 │   ├── inspect_raw.py              # Schema, sample, and null-count inspection (Spark UI check)
 │   ├── profile_raw_issues.py       # Single-pass raw data quality audit
@@ -108,30 +115,16 @@ Execute the scripts in order from the project root:
 
 ```bash
 # 1. Inspect raw schemas and null counts (opens Spark UI at http://localhost:4040)
-python src/inspect_raw.py
+python src/profiling.py
 
-# 2. Run the raw data-quality audit (saves reports to output/logs/)
-python src/profile_raw_issues.py
-
-# 3. Clean, quarantine invalid rows, deduplicate & join zone lookup -> data/processed/
+# 2. Clean, quarantine invalid rows, deduplicate & join zone lookup -> data/processed/
 python src/cleaning.py
 
-# 4. Generate aggregations, Spark SQL views, window rankings & samples -> data/curated/
-python src/curate_and_analyze.py
+# 3. Generate aggregations, Spark SQL views, window rankings & samples -> data/curated/
+python src/curated.py
 
-# 5. Generate formatted Spark SQL business report -> output/logs/business_report.txt
+# 4. Generate formatted Spark SQL business report -> output/logs/business_report.txt
 python src/business_report.py
 ```
-
----
-
-## Outputs Generated
-
-- **`./data/processed/cityride_cleaned.parquet`** — Partitioned, cleaned, and zone-enriched trip records.
-- **`./data/processed/cityride_quarantined.parquet`** — Rejected records tagged with a `quarantine_reasons` array.
-- **`./data/curated/*.parquet`** — Pre-aggregated tables: `trips_by_zone`, `hourly_demand`, `popular_routes`, `borough_metrics`, `payment_summary`, `ranked_zones_by_borough`, and `top_hours`.
-- **`./output/logs/raw_data_issues.txt` & `.csv`** — Full raw data-quality audit summary.
-- **`./output/logs/cleaning_report.txt` & `.csv`** — Row-count reconciliation and rule trigger breakdown.
-- **`./output/logs/business_report.txt`** — Formatted business questions paired with Spark SQL query results.
 
 ---

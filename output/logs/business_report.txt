@@ -1,6 +1,7 @@
 CITYRIDE BUSINESS REPORT (FROM CURATED LAYER)
-Generated: 2026-12-30 14:14:20
+Generated: 2026-12-30 15:06:56
 Source: ./data/curated/
+Charts: ./output/charts/
 ==========================================================================================
 
 Q1. What are the trip counts by pickup borough and top pickup zones?
@@ -24,6 +25,7 @@ Q1. What are the trip counts by pickup borough and top pickup zones?
 | Manhattan      | Lenox Hill West              | 82421      |
 | Manhattan      | Midtown North                | 81276      |
 +----------------+------------------------------+------------+
+Chart saved: ./output/charts\q1.png
 
 Q2. What is the peak demand by pickup hour?
 ------------------------------------------------------------------------------------------
@@ -55,6 +57,7 @@ Q2. What is the peak demand by pickup hour?
 | 5           | 31698      | 34.76            |
 | 4           | 27493      | 31.73            |
 +-------------+------------+------------------+
+Chart saved: ./output/charts\q2.png
 
 Q3. How does trip demand vary by day of week?
 ------------------------------------------------------------------------------------------
@@ -69,6 +72,7 @@ Q3. How does trip demand vary by day of week?
 | Sun         | 359484     |
 | Mon         | 352698     |
 +-------------+------------+
+Chart saved: ./output/charts\q3.png
 
 Q4. What are the top 10 pickup-to-drop-off zone pairs (popular routes)?
 ------------------------------------------------------------------------------------------
@@ -83,9 +87,10 @@ Q4. What are the top 10 pickup-to-drop-off zone pairs (popular routes)?
 | Manhattan      | Upper East Side South | Manhattan       | Midtown Center        | 9103       | 1.05            | 9.92             | 18.35            |
 | Manhattan      | Lincoln Square East   | Manhattan       | Upper West Side South | 8664       | 0.97            | 6.51             | 15.4             |
 | Manhattan      | Upper West Side South | Manhattan       | Upper West Side North | 8464       | 0.83            | 5.53             | 14.31            |
-| Manhattan      | Midtown Center        | Manhattan       | Upper East Side North | 8217       | 1.89            | 14.4             | 23.86            |
+| Manhattan      | Midtown Center        | Manhattan       | Upper East Side North | 8217       | 1.89            | 14.40            | 23.86            |
 | Manhattan      | Lenox Hill West       | Manhattan       | Upper East Side North | 8168       | 1.06            | 8.29             | 16.36            |
 +----------------+-----------------------+-----------------+-----------------------+------------+-----------------+------------------+------------------+
+Chart saved: ./output/charts\q4.png
 
 Q5. What are the average distance, duration, and total fare by pickup borough?
 ------------------------------------------------------------------------------------------
@@ -97,10 +102,11 @@ Q5. What are the average distance, duration, and total fare by pickup borough?
 | Brooklyn       | 146289     | 5.77            | 30.57            | 35.28            |
 | Bronx          | 35247      | 7.78            | 39.22            | 36.28            |
 | Unknown        | 3976       | 3.54            | 16.49            | 30.11            |
-| N/A            | 679        | 8.02            | 18.2             | 86.17            |
+| N/A            | 679        | 8.02            | 18.20            | 86.17            |
 | Staten Island  | 454        | 8.73            | 29.65            | 52.24            |
-| EWR            | 116        | 2.0             | 4.3              | 110.9            |
+| EWR            | 116        | 2.0             | 4.30             | 110.9            |
 +----------------+------------+-----------------+------------------+------------------+
+Chart saved: ./output/charts\q5.png
 
 Q6. How do trip volume, average fare, tips, and revenue compare by payment type?
 ------------------------------------------------------------------------------------------
@@ -113,6 +119,7 @@ Q6. How do trip volume, average fare, tips, and revenue compare by payment type?
 | 4            | 27543      | 29.83            | 0.0            | 821589.99     |
 | 3            | 8837       | 25.46            | 0.0            | 224963.25     |
 +--------------+------------+------------------+----------------+---------------+
+Chart saved: ./output/charts\q6.png
 
 Q7. What are the top 3 pickup zones within each borough (Window Function)?
 ------------------------------------------------------------------------------------------
@@ -138,4 +145,5 @@ Q7. What are the top 3 pickup zones within each borough (Window Function)?
 | Staten Island  | 3         | South Beach/Dongan Hills         | 62         |
 | Unknown        | 1         | N/A                              | 3976       |
 +----------------+-----------+----------------------------------+------------+
+Chart saved: ./output/charts\q7.png
 

@@ -1,0 +1,141 @@
+CITYRIDE BUSINESS REPORT (FROM CURATED LAYER)
+Generated: 2026-12-30 14:14:20
+Source: ./data/curated/
+==========================================================================================
+
+Q1. What are the trip counts by pickup borough and top pickup zones?
+------------------------------------------------------------------------------------------
++----------------+------------------------------+------------+
+| pickup_borough | pickup_zone                  | trip_count |
++----------------+------------------------------+------------+
+| Manhattan      | Upper East Side South        | 151768     |
+| Manhattan      | Upper East Side North        | 144800     |
+| Queens         | JFK Airport                  | 141353     |
+| Manhattan      | Midtown Center               | 138597     |
+| Manhattan      | Penn Station/Madison Sq West | 105065     |
+| Manhattan      | Lincoln Square East          | 103984     |
+| Manhattan      | Midtown East                 | 103193     |
+| Manhattan      | Times Sq/Theatre District    | 100372     |
+| Manhattan      | East Village                 | 96075      |
+| Manhattan      | Upper West Side South        | 91849      |
+| Manhattan      | Union Sq                     | 89735      |
+| Manhattan      | Murray Hill                  | 87547      |
+| Manhattan      | East Chelsea                 | 85676      |
+| Manhattan      | Lenox Hill West              | 82421      |
+| Manhattan      | Midtown North                | 81276      |
++----------------+------------------------------+------------+
+
+Q2. What is the peak demand by pickup hour?
+------------------------------------------------------------------------------------------
++-------------+------------+------------------+
+| pickup_hour | trip_count | avg_total_amount |
++-------------+------------+------------------+
+| 18          | 228726     | 29.31            |
+| 17          | 220123     | 30.21            |
+| 15          | 212518     | 30.03            |
+| 19          | 208252     | 29.69            |
+| 20          | 205762     | 29.73            |
+| 21          | 205513     | 29.83            |
+| 16          | 202608     | 31.34            |
+| 14          | 198887     | 29.8             |
+| 22          | 188554     | 30.09            |
+| 13          | 187585     | 28.54            |
+| 12          | 179955     | 28.14            |
+| 11          | 164936     | 27.62            |
+| 10          | 155113     | 27.89            |
+| 9           | 150868     | 28.42            |
+| 23          | 147615     | 30.74            |
+| 8           | 142934     | 30.21            |
+| 7           | 109591     | 31.48            |
+| 0           | 108101     | 30.15            |
+| 1           | 74960      | 29.37            |
+| 6           | 61573      | 33.26            |
+| 2           | 51998      | 27.86            |
+| 3           | 37150      | 28.36            |
+| 5           | 31698      | 34.76            |
+| 4           | 27493      | 31.73            |
++-------------+------------+------------------+
+
+Q3. How does trip demand vary by day of week?
+------------------------------------------------------------------------------------------
++-------------+------------+
+| day_of_week | trip_count |
++-------------+------------+
+| Sat         | 647810     |
+| Thu         | 611908     |
+| Fri         | 607829     |
+| Wed         | 471988     |
+| Tue         | 450796     |
+| Sun         | 359484     |
+| Mon         | 352698     |
++-------------+------------+
+
+Q4. What are the top 10 pickup-to-drop-off zone pairs (popular routes)?
+------------------------------------------------------------------------------------------
++----------------+-----------------------+-----------------+-----------------------+------------+-----------------+------------------+------------------+
+| pickup_borough | pickup_zone           | dropoff_borough | dropoff_zone          | trip_count | avg_distance_mi | avg_duration_min | avg_total_amount |
++----------------+-----------------------+-----------------+-----------------------+------------+-----------------+------------------+------------------+
+| Manhattan      | Upper East Side South | Manhattan       | Upper East Side North | 23139      | 1.02            | 7.93             | 16.09            |
+| Manhattan      | Upper East Side North | Manhattan       | Upper East Side South | 20039      | 1.01            | 9.19             | 17.04            |
+| Manhattan      | Upper East Side North | Manhattan       | Upper East Side North | 15874      | 0.63            | 5.52             | 13.83            |
+| Manhattan      | Upper East Side South | Manhattan       | Upper East Side South | 14716      | 0.63            | 6.12             | 14.42            |
+| Manhattan      | Midtown Center        | Manhattan       | Upper East Side South | 9914       | 1.05            | 10.11            | 18.92            |
+| Manhattan      | Upper East Side South | Manhattan       | Midtown Center        | 9103       | 1.05            | 9.92             | 18.35            |
+| Manhattan      | Lincoln Square East   | Manhattan       | Upper West Side South | 8664       | 0.97            | 6.51             | 15.4             |
+| Manhattan      | Upper West Side South | Manhattan       | Upper West Side North | 8464       | 0.83            | 5.53             | 14.31            |
+| Manhattan      | Midtown Center        | Manhattan       | Upper East Side North | 8217       | 1.89            | 14.4             | 23.86            |
+| Manhattan      | Lenox Hill West       | Manhattan       | Upper East Side North | 8168       | 1.06            | 8.29             | 16.36            |
++----------------+-----------------------+-----------------+-----------------------+------------+-----------------+------------------+------------------+
+
+Q5. What are the average distance, duration, and total fare by pickup borough?
+------------------------------------------------------------------------------------------
++----------------+------------+-----------------+------------------+------------------+
+| pickup_borough | trip_count | avg_distance_mi | avg_duration_min | avg_total_amount |
++----------------+------------+-----------------+------------------+------------------+
+| Manhattan      | 2995728    | 2.53            | 14.95            | 25.58            |
+| Queens         | 320024     | 11.04           | 32.67            | 64.74            |
+| Brooklyn       | 146289     | 5.77            | 30.57            | 35.28            |
+| Bronx          | 35247      | 7.78            | 39.22            | 36.28            |
+| Unknown        | 3976       | 3.54            | 16.49            | 30.11            |
+| N/A            | 679        | 8.02            | 18.2             | 86.17            |
+| Staten Island  | 454        | 8.73            | 29.65            | 52.24            |
+| EWR            | 116        | 2.0             | 4.3              | 110.9            |
++----------------+------------+-----------------+------------------+------------------+
+
+Q6. How do trip volume, average fare, tips, and revenue compare by payment type?
+------------------------------------------------------------------------------------------
++--------------+------------+------------------+----------------+---------------+
+| payment_type | trip_count | avg_total_amount | avg_tip_amount | total_revenue |
++--------------+------------+------------------+----------------+---------------+
+| 1            | 2180769    | 29.48            | 4.11           | 64294463.56   |
+| 0            | 994618     | 31.51            | 0.38           | 31339031.6    |
+| 2            | 290746     | 25.16            | 0.0            | 7315221.93    |
+| 4            | 27543      | 29.83            | 0.0            | 821589.99     |
+| 3            | 8837       | 25.46            | 0.0            | 224963.25     |
++--------------+------------+------------------+----------------+---------------+
+
+Q7. What are the top 3 pickup zones within each borough (Window Function)?
+------------------------------------------------------------------------------------------
++----------------+-----------+----------------------------------+------------+
+| pickup_borough | zone_rank | pickup_zone                      | trip_count |
++----------------+-----------+----------------------------------+------------+
+| Bronx          | 1         | Mott Haven/Port Morris           | 2605       |
+| Bronx          | 2         | East Concourse/Concourse Village | 1767       |
+| Bronx          | 3         | Melrose South                    | 1544       |
+| Brooklyn       | 1         | Williamsburg (North Side)        | 8732       |
+| Brooklyn       | 2         | Crown Heights North              | 6716       |
+| Brooklyn       | 3         | Williamsburg (South Side)        | 6689       |
+| EWR            | 1         | Newark Airport                   | 116        |
+| Manhattan      | 1         | Upper East Side South            | 151768     |
+| Manhattan      | 2         | Upper East Side North            | 144800     |
+| Manhattan      | 3         | Midtown Center                   | 138597     |
+| N/A            | 1         | Outside of NYC                   | 679        |
+| Queens         | 1         | JFK Airport                      | 141353     |
+| Queens         | 2         | LaGuardia Airport                | 81120      |
+| Queens         | 3         | Astoria                          | 9360       |
+| Staten Island  | 1         | Arrochar/Fort Wadsworth          | 87         |
+| Staten Island  | 2         | Stapleton                        | 71         |
+| Staten Island  | 3         | South Beach/Dongan Hills         | 62         |
+| Unknown        | 1         | N/A                              | 3976       |
++----------------+-----------+----------------------------------+------------+
+

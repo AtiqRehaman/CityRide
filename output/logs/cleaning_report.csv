@@ -1,0 +1,21 @@
+metric,value
+target_month,2026-01
+raw_input_rows,3724889
+quarantined_rows,222376
+valid_before_dedup,3502513
+duplicates_removed,0
+final_cleaned_rows,3502513
+rows_after_zone_joins,3502513
+null_passenger_count_retained,994618
+missing_pickup_zone,0
+missing_dropoff_zone,0
+rule: missing_timestamps,0
+rule: out_of_target_month (2026-01),7
+rule: invalid_duration_non_positive,45070
+rule: invalid_duration_gt_1440_min,35
+rule: invalid_distance_non_positive,125738
+rule: invalid_distance_gt_100_mi,162
+rule: invalid_fare_amount,41545
+rule: invalid_tip_amount,67
+rule: invalid_total_amount,40417
+rule: invalid_passenger_count,14787

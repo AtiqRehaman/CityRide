@@ -1,0 +1,18 @@
+dataset,issue,count,percent,note
+yellow_tripdata_2026-01,Null values in passenger_count,1088058,29.2105,
+yellow_tripdata_2026-01,Null values in RatecodeID,1088058,29.2105,
+yellow_tripdata_2026-01,Null values in store_and_fwd_flag,1088058,29.2105,
+yellow_tripdata_2026-01,Null values in congestion_surcharge,1088058,29.2105,
+yellow_tripdata_2026-01,Null values in Airport_fee,1088058,29.2105,
+yellow_tripdata_2026-01,Drop-off before pickup,1,0.0,Negative trip duration
+yellow_tripdata_2026-01,Zero-second trip (dropoff == pickup),45069,1.2099,Zero duration
+yellow_tripdata_2026-01,Trip duration > 24 hours,35,0.0009,Potential outlier / stuck meter
+yellow_tripdata_2026-01,Pickup date outside Jan 2026,7,0.0002,Out-of-month record
+yellow_tripdata_2026-01,Zero trip_distance,125738,3.3756,No distance recorded
+yellow_tripdata_2026-01,Extreme trip_distance (> 100 mi),162,0.0043,Potential outlier
+yellow_tripdata_2026-01,passenger_count == 0 (non-null),14787,0.397,Zero passengers
+yellow_tripdata_2026-01,Negative fare_amount,39463,1.0594,Refund / reversal / error
+yellow_tripdata_2026-01,Zero fare_amount,2082,0.0559,Zero base fare
+yellow_tripdata_2026-01,Negative tip_amount,67,0.0018,Invalid negative tip
+yellow_tripdata_2026-01,Negative total_amount,39984,1.0734,Refund / reversal / error
+yellow_tripdata_2026-01,Zero total_amount,433,0.0116,Zero total charge
